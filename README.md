@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,609 · **Forks**: 958 · **Open issues**: 4,516 · **Contributors**: 381
+- **Stars**: 11,613 · **Forks**: 956 · **Open issues**: 4,518 · **Contributors**: 381
 
 ## Totals (cumulative)
 
-- **Releases**: 407 · **Merged PRs**: 7807 · **Open PRs**: 48 · **Closed issues**: 4277 · **Open issues**: 239 · **Commits**: 7348
+- **Releases**: 407 · **Merged PRs**: 7807 · **Open PRs**: 48 · **Closed issues**: 4277 · **Open issues**: 241 · **Commits**: 7348
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 5 | 182 | 20 | 55 | 37 | 0 |
-| last60d | 2026-09-29 | 13 | 327 | 31 | 126 | 74 | 0 |
-| 90d | 2026-08-30 | 18 | 486 | 36 | 201 | 123 | 0 |
-| last180d | 2026-06-01 | 32 | 872 | 41 | 371 | 176 | 0 |
-| 360d | 2025-12-03 | 56 | 1358 | 44 | 772 | 208 | 0 |
-| last720d | 2024-12-08 | 98 | 2269 | 45 | 1621 | 227 | 2244 |
+| 30d | 2026-10-30 | 5 | 181 | 20 | 53 | 39 | 162 |
+| last60d | 2026-09-30 | 12 | 317 | 31 | 118 | 76 | 334 |
+| 90d | 2026-08-31 | 18 | 471 | 36 | 195 | 125 | 488 |
+| last180d | 2026-06-02 | 32 | 865 | 41 | 369 | 178 | 870 |
+| 360d | 2025-12-04 | 56 | 1355 | 44 | 758 | 210 | 1366 |
+| last720d | 2024-12-09 | 98 | 2266 | 45 | 1616 | 229 | 2243 |
 
 ## Release assets
 
@@ -136,4 +136,4 @@ Install metadata for talos lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:23:34Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:59:52Z._
