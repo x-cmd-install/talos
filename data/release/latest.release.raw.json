@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5685,
       "digest": "sha256:c49a7d741ea79fc74619083d575b1cf26fe92bf229307b5c51358ae68e94b197",
-      "download_count": 3,
+      "download_count": 23,
       "created_at": "2026-12-09T11:34:12Z",
       "updated_at": "2026-12-09T11:34:12Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/cloud-images.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 96710144,
       "digest": "sha256:fb0bc89cf7010243f0a361c6037aa0be5c8a877272540e0164aefdb7098eaa83",
-      "download_count": 4,
+      "download_count": 62,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:00Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/initramfs-amd64.xz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9996,
       "digest": "sha256:1866bcb682271477b429c8872565f0b5ede77e0b5d84944dd544db30358549dd",
-      "download_count": 2,
+      "download_count": 16,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/initramfs-amd64.xz.bundle"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 86896653,
       "digest": "sha256:cda7beef3a175f3ea35565475a1bc635f7140bf18c20a08acce39e6b0e153d47",
-      "download_count": 2,
+      "download_count": 13,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:00Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/initramfs-arm64.xz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 10239,
       "digest": "sha256:101ed1414317fbc0204bc7a1f5e41568d4476c95dafed95a3f4fd5fe2800c553",
-      "download_count": 2,
+      "download_count": 8,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/initramfs-arm64.xz.bundle"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 116883968,
       "digest": "sha256:c634921d61e7e7b1156d133b3da4cecc8f3db4154add37705823bd3f36c14c05",
-      "download_count": 3,
+      "download_count": 12,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:01Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-amd64-uki.efi"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 10098,
       "digest": "sha256:0c2b7817486aab1085aa5090895367c35f9dff1e47efc6bdcb3b577bf472422f",
-      "download_count": 2,
+      "download_count": 11,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-amd64-uki.efi.bundle"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 364195840,
       "digest": "sha256:78a6ded30a72cad468edbe53d624c26a9eb64ebf72012f3b8077fd6b215d08bd",
-      "download_count": 2,
+      "download_count": 199,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:06Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-amd64.iso"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 10098,
       "digest": "sha256:f8b56398a29c07c7cc9c7e7bd7b499ad691a50fabf1e1641a693dce8b2458271",
-      "download_count": 2,
+      "download_count": 13,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-amd64.iso.bundle"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 232061173,
       "digest": "sha256:d7582bb97f3388d7593dc0cebf47c0ae6b7531238013178c1bb742872afd1e03",
-      "download_count": 3,
+      "download_count": 25,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:03Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-amd64.raw.zst"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 9965,
       "digest": "sha256:930859ac3103a02d56a6b311d428a13215714a43a0cae346e87ae96dacdc44d8",
-      "download_count": 2,
+      "download_count": 9,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-amd64.raw.zst.bundle"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 106902528,
       "digest": "sha256:d2e32acd8f19ce46ef81fa4ade093eb83b253d02613fbc193a9b99360da93d66",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:00Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-arm64-uki.efi"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 10184,
       "digest": "sha256:58e39f67e7362cdf7f84d12ba5816b84ec30dfe8e224f2d1e4e791889d120ed7",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-arm64-uki.efi.bundle"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 226799616,
       "digest": "sha256:7f96d728a9e37932a6f12ddeb677c9c6e36de34fa873ee754303a206c74422f6",
-      "download_count": 2,
+      "download_count": 15,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:02Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-arm64.iso"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 10012,
       "digest": "sha256:ab5136d18565b6a5e5d2d87600777f678b4b325e3eb82d985969c6ede71374d6",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-arm64.iso.bundle"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 106296433,
       "digest": "sha256:e6075e2978ec004dc5a39a8382535d3ad5275c69408dc686b86671a817385c22",
-      "download_count": 2,
+      "download_count": 8,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:00Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-arm64.raw.zst"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 9957,
       "digest": "sha256:835864fb5c771579c3540346bf54ac7912676c65cfe8a2abcc0eff84ae2074e2",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-arm64.raw.zst.bundle"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 2298,
       "digest": "sha256:5afe7f28406ccf70f1ed667b4eabdee26b88a8ceb2a5c27a4e382e479bee691f",
-      "download_count": 90,
+      "download_count": 3527,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/sha256sum.txt"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 10098,
       "digest": "sha256:75f397c3978f18f3541cc7f66401e3a32405de253d3f04d95d43c2cb7f836488",
-      "download_count": 40,
+      "download_count": 1770,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/sha256sum.txt.bundle"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 3962,
       "digest": "sha256:c5c95778d98191447dd0a887260e54260c7343fb6818d55a20de630d0d598e5b",
-      "download_count": 4,
+      "download_count": 99,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/sha512sum.txt"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 9914,
       "digest": "sha256:e4bcaa9a60aae31998841cc0c5f365c45125486f39063d308806d19b72dd24f5",
-      "download_count": 2,
+      "download_count": 11,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/sha512sum.txt.bundle"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 709936,
       "digest": "sha256:e4544564e198a3d810b357f865bc12350644c1280822de2489e43419ba3fc7de",
-      "download_count": 8,
+      "download_count": 76,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talos-amd64.spdx.json"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 9961,
       "digest": "sha256:5be48f4f931c185bb2c167de62b6275d60b15065777c8a11865929fa0ecb0144",
-      "download_count": 2,
+      "download_count": 12,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talos-amd64.spdx.json.bundle"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 709911,
       "digest": "sha256:49f4fa59a627ed6b5454f3c602eabb498888455957a32bdbc68b5478ec31f7b9",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talos-arm64.spdx.json"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 10231,
       "digest": "sha256:89988129b66e3c1f9087189df8e3d73c466cc1d781aaf5ca324ec21c0fb5c60c",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talos-arm64.spdx.json.bundle"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 708450,
       "digest": "sha256:b48bd45ba3ba268d47b8954f519c18705794d49dfa20e4d632179aeff86ef240",
-      "download_count": 2,
+      "download_count": 8,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talos-container-amd64.spdx.json"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 10141,
       "digest": "sha256:358d59fb12a4f2a0564c5a491e141000e304f390c729d9120533086e3655a7b2",
-      "download_count": 2,
+      "download_count": 8,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talos-container-amd64.spdx.json.bundle"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 708425,
       "digest": "sha256:d9c58dc064ba0ad4b9d88a1531124b16d82caa64b3b0e9e086c2f51eac14a1fa",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talos-container-arm64.spdx.json"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 10008,
       "digest": "sha256:2988e630f46a8b2fd837b706abeddb46f7a61c312852dec7d712451d819b941d",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talos-container-arm64.spdx.json.bundle"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 5811206,
       "digest": "sha256:cf70d8574ffda5758f30a760a85357474c7c2f0212bb2e623d6ed1b985e72b5b",
-      "download_count": 2,
+      "download_count": 29,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:56Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-cni-bundle-amd64.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 10094,
       "digest": "sha256:cfae0ce1ff4e5f62492dcd70b01082a2f2bce4de3c7a2c94d303d83af54b36bf",
-      "download_count": 2,
+      "download_count": 8,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-cni-bundle-amd64.tar.gz.bundle"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 5241426,
       "digest": "sha256:e22a6a9ae1e227414c97a21080eb864dfb404f3e9dfd3f9e76e3f9df4026796d",
-      "download_count": 2,
+      "download_count": 10,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:56Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-cni-bundle-arm64.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 10055,
       "digest": "sha256:2d2eacaab5fba85d5b6063667422cb8e352c580e462f6a94e4f25bc5ff6a836d",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-cni-bundle-arm64.tar.gz.bundle"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 121107024,
       "digest": "sha256:45f25aa82328709acdc8e7533bce798a978dc3bcc04776a42f1662fedb33f983",
-      "download_count": 10,
+      "download_count": 98,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:01Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-darwin-amd64"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 10153,
       "digest": "sha256:bee3fef72d7843f9bac43dd650499a12311bf1a3b5fad4d00b1da433208fba74",
-      "download_count": 2,
+      "download_count": 7,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-darwin-amd64.bundle"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 114394978,
       "digest": "sha256:36d7d40bed75ce03e9a8e78b782b7d56b75d819fe2fe27447388149e4ab83c84",
-      "download_count": 15,
+      "download_count": 232,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:00Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-darwin-arm64"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 10196,
       "digest": "sha256:14c10eeca3117af3a7e76d074166e78545c6183a3e74dade1439ec63c9dd0b51",
-      "download_count": 2,
+      "download_count": 7,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-darwin-arm64.bundle"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 115265708,
       "digest": "sha256:39955aa44d6c3b235fed9c6832aeaf699827be3b62b6fc82ec3ee3bee081553f",
-      "download_count": 3,
+      "download_count": 16,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:01Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-freebsd-amd64"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 10008,
       "digest": "sha256:ca0fe772f41693a2efc1aaed32b3bcf8e741601157f0a586d59b5df9fe69d98f",
-      "download_count": 2,
+      "download_count": 7,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-freebsd-amd64.bundle"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 107806892,
       "digest": "sha256:c78b499974819f4ada55755a9b21fb85881f39cdeadf64371d77f73044dd8798",
-      "download_count": 3,
+      "download_count": 13,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:00Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-freebsd-arm64"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 10094,
       "digest": "sha256:20055866a6e0fc79837bd8791b3105cf9e64b6a82a5cad107f45602490e795b6",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-freebsd-arm64.bundle"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 119177378,
       "digest": "sha256:cb13f4841d9c41763bf5e95a8a069bfac5d5e914bb99d4d0f3d53ce3b63a7ece",
-      "download_count": 106,
+      "download_count": 4013,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:00Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-linux-amd64"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 10137,
       "digest": "sha256:70488203f43b992cb64bc65d2fae18ee4f7e107fee6f8a6125e1aad7ac63ed0f",
-      "download_count": 2,
+      "download_count": 12,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-linux-amd64.bundle"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 111607970,
       "digest": "sha256:8ccbb38dce92262f72f1f520b19c64c1f74cae9f21e3419f86aaf170cb0083b0",
-      "download_count": 22,
+      "download_count": 337,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:00Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-linux-arm64"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 10196,
       "digest": "sha256:3d9c6bff2ec30e6f752faa6d297f51541769ebd078073847f394ac5f78c27b68",
-      "download_count": 2,
+      "download_count": 7,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-linux-arm64.bundle"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 111345826,
       "digest": "sha256:bec9cf0fa0c50e825444a7eaac67a0e514382b6cb80b4f1c2032c9b3617be46f",
-      "download_count": 5,
+      "download_count": 11,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:00Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-linux-armv7"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 10192,
       "digest": "sha256:28bdbb2802c87d34888245d386ddb237d5b137e191f37c435be889836ee3e974",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-linux-armv7.bundle"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 107675810,
       "digest": "sha256:8621b14102d0649d1838a8cced980432cebbc1aadf66822efcfaf70f1e12ffa6",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:00Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-linux-riscv64"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 10247,
       "digest": "sha256:fb9201bb0e07bb8b8a4170b2972af5a5d1a64417a4eefc873e4606681acb74b5",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-linux-riscv64.bundle"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 118187520,
       "digest": "sha256:25f704550b5a9a6c9c3af279b38cfbdca93795a9cc0d227aa82528fdf2ec5f3e",
-      "download_count": 10,
+      "download_count": 192,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:01Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-windows-amd64.exe"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 10141,
       "digest": "sha256:f1c1343848e0227bffc2e24e6d9dc352f753ed41ef7f9f8a1e4d6e3cc62355c5",
-      "download_count": 2,
+      "download_count": 11,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-windows-amd64.exe.bundle"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 109186048,
       "digest": "sha256:7bf201422d725fe8292feef7f0156b3da000a16f61037313a96ceb67faf5185b",
-      "download_count": 4,
+      "download_count": 34,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:10:00Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-windows-arm64.exe"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 10149,
       "digest": "sha256:e76e4a40b10c4df27f82f8bd53eb10ac0161dee1dfaa5bd366a5eecbf4bbb3f0",
-      "download_count": 2,
+      "download_count": 7,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/talosctl-windows-arm64.exe.bundle"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 19374592,
       "digest": "sha256:c5538f6efa67fd3315710557942823bcb46e10b50da2394fa73711643071f3d3",
-      "download_count": 4,
+      "download_count": 58,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:56Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/vmlinuz-amd64"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 10184,
       "digest": "sha256:16b52af0adf051324cffd41c19a170b9f8ecce1a660a95054818d251244dd05f",
-      "download_count": 2,
+      "download_count": 10,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/vmlinuz-amd64.bundle"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 19227136,
       "digest": "sha256:a42a77e80ad8449e0339d2d8284b8b04f0354abb453c3f589e427ca52e668bea",
-      "download_count": 2,
+      "download_count": 11,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:56Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/vmlinuz-arm64"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 10055,
       "digest": "sha256:377764ae96c51a0cd739f462a4b4c4d71d408152b9651307b6393bdb4389cec9",
-      "download_count": 2,
+      "download_count": 7,
       "created_at": "2026-12-09T11:09:55Z",
       "updated_at": "2026-12-09T11:09:55Z",
       "browser_download_url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/vmlinuz-arm64.bundle"
