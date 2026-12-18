@@ -14,11 +14,11 @@ x install talos
 
 ## Code insight
 
-Total: **781,789** lines of code across **4695** files in the top 5 languages.
+Total: **781,854** lines of code across **4695** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 720,235 | 70,886 | 134,710 | 3643 |
+| Go | 720,300 | 70,902 | 134,727 | 3643 |
 | Yaml | 27,399 | 74 | 22 | 931 |
 | Json | 23,246 | 0 | 0 | 47 |
 | Protobuf | 5,692 | 2,517 | 979 | 52 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,706 · **Forks**: 992 · **Open issues**: 4,619 · **Contributors**: 387
+- **Stars**: 11,714 · **Forks**: 992 · **Open issues**: 4,621 · **Contributors**: 388
 
 ## Totals (cumulative)
 
-- **Releases**: 410 · **Merged PRs**: 7910 · **Open PRs**: 47 · **Closed issues**: 4357 · **Open issues**: 262 · **Commits**: 7462
+- **Releases**: 410 · **Merged PRs**: 7914 · **Open PRs**: 47 · **Closed issues**: 4359 · **Open issues**: 262 · **Commits**: 7466
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 6 | 171 | 16 | 34 | 91 | 161 |
-| last60d | 2026-10-18 | 11 | 353 | 28 | 119 | 127 | 401 |
-| 90d | 2026-09-18 | 16 | 488 | 34 | 180 | 143 | 547 |
-| last180d | 2026-06-20 | 33 | 891 | 39 | 411 | 206 | 933 |
-| 360d | 2025-12-22 | 56 | 1406 | 43 | 790 | 235 | 1448 |
-| last720d | 2024-12-27 | 96 | 2293 | 43 | 1642 | 251 | 2290 |
+| 30d | 2026-11-18 | 6 | 168 | 16 | 35 | 90 | 165 |
+| last60d | 2026-10-19 | 11 | 354 | 28 | 112 | 119 | 405 |
+| 90d | 2026-09-19 | 16 | 492 | 33 | 182 | 142 | 551 |
+| last180d | 2026-06-21 | 33 | 894 | 39 | 412 | 206 | 937 |
+| 360d | 2025-12-23 | 55 | 1405 | 43 | 788 | 235 | 1452 |
+| last720d | 2024-12-28 | 96 | 2296 | 43 | 1643 | 251 | 2290 |
 
 ## Release assets
 
@@ -136,4 +136,4 @@ Install metadata for talos lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:30:51Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:57:09Z._
