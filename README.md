@@ -14,14 +14,14 @@ x install talos
 
 ## Code insight
 
-Total: **791,316** lines of code across **4793** files in the top 5 languages.
+Total: **791,923** lines of code across **4798** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 727,219 | 71,746 | 136,324 | 3670 |
-| Yaml | 29,794 | 74 | 22 | 1001 |
+| Go | 727,784 | 71,820 | 136,451 | 3675 |
+| Yaml | 29,798 | 74 | 22 | 1001 |
 | Json | 23,338 | 0 | 0 | 47 |
-| Protobuf | 5,720 | 2,523 | 987 | 53 |
+| Protobuf | 5,723 | 2,525 | 988 | 53 |
 | Sh | 1,577 | 151 | 356 | 22 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.16.0-alpha.0` (2026-12-23)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 - **Assets in release**: 57
 
 ## Popularity
 
-- **Stars**: 11,779 · **Forks**: 1,001 · **Open issues**: 4,645 · **Contributors**: 390
+- **Stars**: 11,785 · **Forks**: 1,004 · **Open issues**: 4,645 · **Contributors**: 390
 
 ## Totals (cumulative)
 
-- **Releases**: 413 · **Merged PRs**: 7950 · **Open PRs**: 48 · **Closed issues**: 4373 · **Open issues**: 272 · **Commits**: 7500
+- **Releases**: 413 · **Merged PRs**: 7958 · **Open PRs**: 50 · **Closed issues**: 4373 · **Open issues**: 272 · **Commits**: 7511
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 8 | 152 | 15 | 33 | 99 | 151 |
-| last60d | 2026-10-26 | 13 | 355 | 27 | 108 | 124 | 398 |
-| 90d | 2026-09-26 | 19 | 486 | 32 | 182 | 151 | 537 |
-| last180d | 2026-06-28 | 34 | 903 | 40 | 417 | 215 | 945 |
-| 360d | 2025-12-30 | 56 | 1426 | 44 | 786 | 244 | 1471 |
-| last720d | 2025-01-04 | 99 | 2329 | 44 | 1647 | 261 | 2321 |
+| 30d | 2026-11-26 | 8 | 150 | 17 | 32 | 99 | 162 |
+| last60d | 2026-10-27 | 12 | 353 | 29 | 107 | 123 | 409 |
+| 90d | 2026-09-27 | 19 | 494 | 34 | 182 | 151 | 548 |
+| last180d | 2026-06-29 | 34 | 905 | 42 | 417 | 214 | 956 |
+| 360d | 2025-12-31 | 56 | 1434 | 46 | 784 | 244 | 1482 |
+| last720d | 2025-01-05 | 99 | 2336 | 46 | 1646 | 261 | 2332 |
 
 ## Release assets
 
@@ -136,4 +136,4 @@ Install metadata for talos lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:57:49Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:40:06Z._
