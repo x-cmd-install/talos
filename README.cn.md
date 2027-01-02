@@ -48,22 +48,22 @@ x install talos
 
 ## 流行度
 
-- **Star**: 11,815 · **Fork**: 1,008 · **开放 issue**: 4,654 · **贡献者**: 390
+- **Star**: 11,817 · **Fork**: 1,008 · **开放 issue**: 4,656 · **贡献者**: 390
 
 ## 累计统计
 
-- **发布数**: 413 · **已合并 PR**: 7969 · **开放 PR**: 52 · **已关闭 issue**: 4381 · **开放 issue**: 273 · **提交数**: 7522
+- **发布数**: 413 · **已合并 PR**: 7969 · **开放 PR**: 52 · **已关闭 issue**: 4381 · **开放 issue**: 275 · **提交数**: 7522
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 6 | 127 | 19 | 26 | 80 | 122 |
-| last60d | 2026-11-02 | 11 | 326 | 26 | 95 | 127 | 359 |
-| 90d | 2026-10-03 | 17 | 462 | 36 | 158 | 154 | 518 |
-| last180d | 2026-07-05 | 34 | 894 | 44 | 415 | 215 | 940 |
-| 360d | 2026-01-06 | 55 | 1440 | 48 | 784 | 245 | 1487 |
-| last720d | 2025-01-11 | 99 | 2334 | 48 | 1642 | 261 | 2331 |
+| 30d | 2026-12-03 | 6 | 120 | 19 | 26 | 80 | 122 |
+| last60d | 2026-11-03 | 11 | 317 | 25 | 94 | 128 | 359 |
+| 90d | 2026-10-04 | 17 | 462 | 36 | 158 | 156 | 518 |
+| last180d | 2026-07-06 | 34 | 891 | 44 | 406 | 217 | 940 |
+| 360d | 2026-01-07 | 55 | 1437 | 48 | 781 | 247 | 1487 |
+| last720d | 2025-01-12 | 99 | 2334 | 48 | 1641 | 263 | 2331 |
 
 ## Release 资产
 
@@ -127,14 +127,6 @@ x install talos
 | [vmlinuz-arm64](https://github.com/siderolabs/talos/releases/download/v1.15.0/vmlinuz-arm64) | 19.3 MiB | `other` |
 | [vmlinuz-arm64.bundle](https://github.com/siderolabs/talos/releases/download/v1.15.0/vmlinuz-arm64.bundle) | 9.7 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/talos) 上共有 **4** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `26.2.0` | ✅ latest |
-
 ## 改进这些数据
 
 talos 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `talos` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -144,4 +136,4 @@ talos 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:39:32Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:00:37Z._

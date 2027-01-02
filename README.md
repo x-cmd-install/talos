@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,815 · **Forks**: 1,008 · **Open issues**: 4,654 · **Contributors**: 390
+- **Stars**: 11,817 · **Forks**: 1,008 · **Open issues**: 4,656 · **Contributors**: 390
 
 ## Totals (cumulative)
 
-- **Releases**: 413 · **Merged PRs**: 7969 · **Open PRs**: 52 · **Closed issues**: 4381 · **Open issues**: 273 · **Commits**: 7522
+- **Releases**: 413 · **Merged PRs**: 7969 · **Open PRs**: 52 · **Closed issues**: 4381 · **Open issues**: 275 · **Commits**: 7522
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 6 | 127 | 19 | 26 | 80 | 122 |
-| last60d | 2026-11-02 | 11 | 326 | 26 | 95 | 127 | 359 |
-| 90d | 2026-10-03 | 17 | 462 | 36 | 158 | 154 | 518 |
-| last180d | 2026-07-05 | 34 | 894 | 44 | 415 | 215 | 940 |
-| 360d | 2026-01-06 | 55 | 1440 | 48 | 784 | 245 | 1487 |
-| last720d | 2025-01-11 | 99 | 2334 | 48 | 1642 | 261 | 2331 |
+| 30d | 2026-12-03 | 6 | 120 | 19 | 26 | 80 | 122 |
+| last60d | 2026-11-03 | 11 | 317 | 25 | 94 | 128 | 359 |
+| 90d | 2026-10-04 | 17 | 462 | 36 | 158 | 156 | 518 |
+| last180d | 2026-07-06 | 34 | 891 | 44 | 406 | 217 | 940 |
+| 360d | 2026-01-07 | 55 | 1437 | 48 | 781 | 247 | 1487 |
+| last720d | 2025-01-12 | 99 | 2334 | 48 | 1641 | 263 | 2331 |
 
 ## Release assets
 
@@ -127,14 +127,6 @@ Lowest-scoring checks:
 | [vmlinuz-arm64](https://github.com/siderolabs/talos/releases/download/v1.15.0/vmlinuz-arm64) | 19.3 MiB | `other` |
 | [vmlinuz-arm64.bundle](https://github.com/siderolabs/talos/releases/download/v1.15.0/vmlinuz-arm64.bundle) | 9.7 KiB | `other` |
 
-## Distribution status
-
-Reported by **4** distros on [repology.org](https://repology.org/project/talos). **2** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `26.2.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for talos lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `talos` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -144,4 +136,4 @@ Install metadata for talos lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:39:31Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:00:36Z._
